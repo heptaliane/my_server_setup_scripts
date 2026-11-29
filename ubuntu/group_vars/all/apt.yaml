@@ -5,6 +5,7 @@ apt_packages:
   - cmake
   - curl
   - firefox
+  - ffmpeg
   - gettext
   - libtool-bin
   - make
