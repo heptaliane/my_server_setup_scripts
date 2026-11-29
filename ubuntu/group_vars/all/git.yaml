@@ -1,9 +1,9 @@
 git_packages:
   - repo_name: vim
     repo_url: https://github.com/vim/vim.git
-    revision: v9.1.1137
+    revision: v9.2.1428
     build_command: make && make install
   - repo_name: nvim
     repo_url: https://github.com/neovim/neovim.git
-    revision: v0.10.4
+    revision: v0.12.6
     build_command: make CMAKE_BUILD_TYPE=Release && make install
