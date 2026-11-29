@@ -18,3 +18,5 @@
   become: true
   when: "repo_path.stdout == ''"
   shell: "{{ build_command }}"
+  args:
+    chdir: "{{ source_dir }}/{{ repo_name }}"
